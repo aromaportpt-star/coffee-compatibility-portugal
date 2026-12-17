@@ -1,6 +1,14 @@
 # Fontes e correções • Sources and corrections
 
-Aroma Port · 2026-12-15
+Aroma Port · 2026-12-17
+
+## Preços e provas de café / Prices and tasting notes
+
+Os preços do [exemplo de 60 cafés](guides/pt-PT/home-coffee-cost.md) são os da Aroma Port em 17 de dezembro de 2026. As ligações na tabela identificam cada embalagem. O cálculo usa o preço por dose sem arredondamento intermédio. Para outras datas ou lojas, substitua os preços e confirme os [portes](https://aromaport.pt/policies/shipping-policy). As descrições de sabor refletem as [notas de prova da loja](https://aromaport.pt/pages/escolher-cafe-portugal).
+
+The [60-coffee example](guides/en/home-coffee-cost.md) uses Aroma Port prices on 17 December 2026. Each row links to the pack used. Calculations keep full precision until the final rounding step. For other dates or shops, substitute the relevant prices and check [delivery](https://aromaport.pt/en/policies/shipping-policy). Flavour descriptions reflect the [shop’s tasting notes](https://aromaport.pt/en/pages/escolher-cafe-portugal).
+
+## Máquinas e formatos / Machines and formats
 
 O fabricante descreve o equipamento. O catálogo da Aroma Port identifica a variante comercializada em Portugal e as notas de prova de cada café. No caso da Essenza Mini, a ficha da loja identifica o código completo. A página da Nespresso descreve a família Original. Para a Spinel, confirme a versão para pastilhas. Quando não há um código numérico confirmado, a coluna de referência usa a designação da versão.
 

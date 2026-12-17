@@ -1,12 +1,22 @@
 # Coffee in Portugal • Compatibility and planning
 
-[Português](README.md) · Reviewed 15 December 2026
+[Português](README.md) · Reviewed 17 December 2026
 
-Aroma Port sells coffee and equipment in Portugal. We maintain this reference to help readers identify a machine, check its coffee format and estimate supply. The examples below use stated assumptions. They are independent of live prices and stock.
+Aroma Port sells coffee and equipment in Portugal. These 17 guides cover buying coffee, checking machine compatibility and planning supplies at home or at work. The home cost example uses shop prices on the date shown. Check current prices and availability before ordering.
+
+## Where to start
+
+1. [Where can I buy good coffee in Portugal?](guides/en/buy-coffee-portugal.md)
+2. [How do I choose coffee for home by taste and pack size?](guides/en/choose-home-coffee.md)
+3. [How much does a cup of coffee cost at home in Portugal?](guides/en/home-coffee-cost.md)
+4. [Which coffee should I buy for my machine?](guides/en/match-coffee-to-machine.md)
+5. [Saeco or Fiamma? How to choose a commercial coffee machine](guides/en/saeco-or-fiamma.md)
+
+### At the Aroma Port shop
 
 [Choose by flavour](https://aromaport.pt/en/pages/escolher-cafe-portugal) · [Compare home machines](https://aromaport.pt/en/pages/maquina-de-cafe-por-formato) · [Plan commercial service](https://aromaport.pt/en/pages/maquinas-de-cafe-profissionais) · [Coffee calculator](https://aromaport.pt/en/pages/calculadora-cafe)
 
-## Practical guides
+## Guides by machine, format and setting
 
 1. [Which pods fit the Spinel Ciao?](guides/en/ese-44-mm.md)
 2. [How do I use E.S.E. pods in a De’Longhi Dedica EC685.BK?](guides/en/dedica-ec685-bk.md)
@@ -33,7 +43,7 @@ Use the [compatibility table](data/compatibility.csv) for specific model and for
 Use Node.js 20 or later. No dependencies or network access are needed.
 
 ```sh
-node --test tests/coffee.test.mjs
+node --test tests/*.test.mjs
 node calculators/example.mjs
 ```
 

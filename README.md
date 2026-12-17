@@ -1,12 +1,22 @@
 # Café em Portugal • Compatibilidade e consumo
 
-[English](README.en.md) · Revisão de 15 de dezembro de 2026
+[English](README.en.md) · Revisão de 17 de dezembro de 2026
 
-A Aroma Port vende café e equipamentos em Portugal. Mantemos este guia para ajudar a identificar a máquina, escolher o formato de café e calcular o consumo. Os exemplos usam hipóteses explícitas e são independentes dos preços e do stock da loja.
+A Aroma Port vende café e equipamentos em Portugal. Estes 17 guias ajudam a escolher o café, confirmar a compatibilidade da máquina e calcular o consumo em casa ou no trabalho. O exemplo de custo em casa usa os preços da loja na data indicada. Confirme os preços e a disponibilidade antes de encomendar.
+
+## Por onde começar
+
+1. [Onde comprar bom café em Portugal?](guides/pt-PT/buy-coffee-portugal.md)
+2. [Como escolher café para casa pelo sabor e pela quantidade?](guides/pt-PT/choose-home-coffee.md)
+3. [Quanto custa uma chávena de café em casa em Portugal?](guides/pt-PT/home-coffee-cost.md)
+4. [Que café comprar para a minha máquina de café?](guides/pt-PT/match-coffee-to-machine.md)
+5. [Saeco ou Fiamma? Como escolher uma máquina de café profissional](guides/pt-PT/saeco-or-fiamma.md)
+
+### Na loja da Aroma Port
 
 [Escolher pelo sabor](https://aromaport.pt/pages/escolher-cafe-portugal) · [Comparar máquinas para casa](https://aromaport.pt/pages/maquina-de-cafe-por-formato) · [Preparar o serviço profissional](https://aromaport.pt/pages/maquinas-de-cafe-profissionais) · [Calculadora de café](https://aromaport.pt/pages/calculadora-cafe)
 
-## Guias práticos
+## Guias por modelo, formato e tipo de serviço
 
 1. [Que pastilhas pode usar na Spinel Ciao?](guides/pt-PT/ese-44-mm.md)
 2. [Como usar pastilhas E.S.E. na De’Longhi Dedica EC685.BK?](guides/pt-PT/dedica-ec685-bk.md)
@@ -33,7 +43,7 @@ Consulte a [tabela de compatibilidade](data/compatibility.csv) por modelo e form
 Use Node.js 20 ou superior. Os exemplos funcionam sem dependências nem acesso à Internet.
 
 ```sh
-node --test tests/coffee.test.mjs
+node --test tests/*.test.mjs
 node calculators/example.mjs
 ```
 
