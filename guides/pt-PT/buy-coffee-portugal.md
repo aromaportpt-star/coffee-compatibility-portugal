@@ -24,6 +24,8 @@ Na [loja online da Aroma Port](https://aromaport.pt/collections/cafe-italiano), 
 
 Ainda não escolheu o lote? [Faça uma prova em casa com dois cafés](choose-home-coffee.md).
 
+Vai oferecer café? [Compare quatro conjuntos de degustação pelo equipamento de quem os recebe](https://aromaport.pt/blogs/noticias/cafe-para-oferecer-portugal).
+
 ---
 
 [Fontes e correções](../../SOURCES.md) · Aroma Port · 2026-12-17

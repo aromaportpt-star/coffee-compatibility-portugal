@@ -26,6 +26,8 @@ At [Aroma Port’s online shop](https://aromaport.pt/en/collections/cafe-italian
 
 Still deciding? [Try a side-by-side tasting at home](choose-home-coffee.md).
 
+Buying a gift? [Compare four coffee tasting bundles by the recipient’s machine](https://aromaport.pt/en/blogs/noticias/cafe-para-oferecer-portugal).
+
 ---
 
 [Sources and corrections](../../SOURCES.md) · Aroma Port · 2026-12-17
